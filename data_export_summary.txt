@@ -1,0 +1,65 @@
+
+================================================================================
+  GST IMPACT ANALYSIS - DATA EXPORT SUMMARY
+================================================================================
+
+Export Date: 2026-04-29 16:25:48
+Output Directory: C:\Users\Nithin\Desktop\Sem IV\Master Thesis\GST
+
+FILES GENERATED:
+-------------------------------------------------------------------------------
+1. metrics_summary.xlsx
+   - Main comparison table (Pre-GST vs Post-GST)
+   - Contains 6 rows x 11 columns
+   - Metrics: Returns, Volatility, Sharpe Ratio, Drawdown
+
+2. monthly_returns.xlsx
+   - Monthly returns for time series visualization
+   - Contains 345 rows x 4 columns
+   - Use for: Line charts, bar charts, trend analysis
+
+3. cumulative_returns.xlsx
+   - Cumulative returns for performance tracking
+   - Contains 10505 rows x 4 columns
+   - Use for: Wealth growth visualization
+
+4. statistical_tests.xlsx
+   - Hypothesis test results
+   - Contains 5 rows x 10 columns
+   - Tests: Wilcoxon (returns), Levene (volatility)
+
+NEXT STEPS FOR POWER BI:
+-------------------------------------------------------------------------------
+1. Open Power BI Desktop
+2. Click "Get Data" -> "Excel"
+3. Select all 4 files from: C:\Users\Nithin\Desktop\Sem IV\Master Thesis\GST
+4. Create relationships between tables using 'Company' and 'Date' columns
+5. Build your dashboard visualizations
+
+KEY INSIGHTS FROM DATA:
+-------------------------------------------------------------------------------
+
+Maruti Suzuki:
+  - Monthly Return: 2.3% -> 1.5%
+  - Sharpe Ratio: 0.96 -> 0.44
+  - Volatility: 22.9% -> 28.2%
+
+Mahindra & Mahindra:
+  - Monthly Return: 1.0% -> -0.5%
+  - Sharpe Ratio: 0.26 -> -0.41
+  - Volatility: 22.8% -> 28.5%
+
+Tata Motors:
+  - Monthly Return: 1.8% -> -1.0%
+  - Sharpe Ratio: 0.67 -> -0.64
+  - Volatility: 24.2% -> 27.9%
+
+Hero MotoCorp:
+  - Monthly Return: 1.7% -> 1.7%
+  - Sharpe Ratio: 0.59 -> 0.48
+  - Volatility: 24.2% -> 28.7%
+
+Ashok Leyland:
+  - Monthly Return: 2.5% -> 1.1%
+  - Sharpe Ratio: 0.99 -> 0.25
+  - Volatility: 23.7% -> 28.5%
